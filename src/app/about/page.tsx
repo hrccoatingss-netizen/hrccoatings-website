@@ -5,14 +5,14 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About HRCCoatings Inc - San Diego Painting Company Since 2003",
   description:
-    "HRCCoatings Inc is a family-owned painting company in San Diego founded in 2003 by Hector Rivera. Father-son team with 20+ years experience, 600+ projects, and a 5.0 Google rating.",
+    "HRCCoatings Inc is an owner-operated painting company in San Diego, established 2003. Owner Junior Rivera runs every project personally. 20+ years experience, 600+ projects, and a 5.0 Google rating.",
 };
 
 const stats = [
   { num: "22+", label: "Years in business" },
   { num: "600+", label: "Projects completed" },
   { num: "5.0", label: "Google rating" },
-  { num: "100%", label: "Family-owned" },
+  { num: "100%", label: "Owner-operated" },
 ];
 
 const services = [
@@ -42,10 +42,10 @@ export default function AboutPage() {
         <div className="absolute inset-0">
           <Image
             src="/images/team-photo.jpg"
-            alt="Hector and Junior Rivera - HRCCoatings Inc founders"
+            alt="Junior Rivera, owner of HRCCoatings Inc"
             fill
             priority
-            className="object-cover object-[50%_28%]"
+            className="object-cover object-[50%_18%]"
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/65 to-ink/30" />
@@ -60,11 +60,11 @@ export default function AboutPage() {
               <span className="text-orange">About</span>
             </div>
             <h1 className="text-white font-black tracking-[-0.045em] leading-[0.92] text-5xl sm:text-6xl lg:text-7xl xl:text-8xl uppercase">
-              Father<br />
-              <span className="text-orange">&amp; son.</span>
+              One owner.<br />
+              <span className="text-orange">Every job.</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-white/80 max-w-2xl leading-relaxed">
-              San Diego&apos;s family-owned painting company since 2003. Two decades of craftsmanship, hundreds of homes, one promise.
+              San Diego&apos;s owner-operated painting company since 2003. Two decades of craftsmanship, hundreds of homes, one promise.
             </p>
           </div>
         </div>
@@ -106,13 +106,13 @@ export default function AboutPage() {
             </div>
             <div className="lg:col-span-8 space-y-5 text-base sm:text-lg leading-relaxed text-stone">
               <p>
-                HRCCoatings Inc was founded in 2003 by <strong className="text-ink">Hector Rivera</strong> in San Diego, California. What started as a one-man painting operation has grown into a trusted, full-service painting and coating company serving homes and businesses across San Diego County.
+                HRCCoatings Inc was founded in 2003 in San Diego, California. What started as a one-man painting operation has grown into a trusted, full-service painting and coating company serving homes and businesses across San Diego County.
               </p>
               <p>
-                Today, Hector runs the company alongside his son, <strong className="text-ink">Junior Rivera</strong>, who serves as Co-Owner and Operations Manager. Together, this father-son team personally manages every project from estimate to final walkthrough.
+                Today the company is owned and run by <strong className="text-ink">Junior Rivera</strong>, who personally manages every project from the first estimate to the final walkthrough.
               </p>
               <p>
-                As a faith-based, family-run business, HRCCoatings Inc operates on principles of honesty, quality craftsmanship, and treating every customer&apos;s home or business with the same care they&apos;d give their own. No middlemen and no handing your job off to another company. Hector and Junior stay on your project from the estimate to the final walkthrough.
+                As a faith-based, owner-operated business, HRCCoatings Inc operates on principles of honesty, quality craftsmanship, and treating every customer&apos;s home or business with the same care they&apos;d give their own. No middlemen and no handing your job off to another company. Junior stays on your project from the estimate to the final walkthrough.
               </p>
             </div>
           </div>

@@ -18,12 +18,12 @@ export const metadata: Metadata = {
     template: "%s | HRCCoatings Inc",
   },
   description:
-    "Professional painting, epoxy flooring, and coating services in San Diego County. Family-run, faith-based company with 20+ years experience. Free estimates. $500 off first project!",
+    "Professional painting, epoxy flooring, and coating services in San Diego County. Owner-operated, faith-based company with 20+ years experience. Free estimates. $500 off first project!",
   metadataBase: new URL("https://hrccoatingsco.com"),
   openGraph: {
     title: "HRCCoatings Inc - San Diego's Trusted Painting Experts",
     description:
-      "Professional painting, epoxy flooring, and coating services in San Diego County. Family-run, faith-based company with 20+ years experience.",
+      "Professional painting, epoxy flooring, and coating services in San Diego County. Owner-operated, faith-based company with 20+ years experience.",
     url: "https://hrccoatingsco.com",
     siteName: "HRCCoatings Inc",
     locale: "en_US",
@@ -121,15 +121,15 @@ export default function RootLayout({
               foundingDate: "2003",
               founder: {
                 "@type": "Person",
-                name: "Hector Rivera",
+                name: "Junior Rivera",
               },
               review: [
                 {
                   "@type": "Review",
                   reviewRating: { "@type": "Rating", ratingValue: 5, bestRating: 5 },
-                  author: { "@type": "Person", name: "Sandra Sandra" },
+                  author: { "@type": "Person", name: "Chris Kerbow" },
                   reviewBody:
-                    "Our experience with Hrccoatings was exceptional! We are very satisfied with the outcome of our project. Hector and Jr. delivered outstanding results on our interior painting.",
+                    "Top tier service. I trust JR with everything. Nothing less than excellence from these guys!",
                 },
                 {
                   "@type": "Review",
@@ -141,9 +141,9 @@ export default function RootLayout({
                 {
                   "@type": "Review",
                   reviewRating: { "@type": "Rating", ratingValue: 5, bestRating: 5 },
-                  author: { "@type": "Person", name: "Jessica Aliano" },
+                  author: { "@type": "Person", name: "Christopher Melendez" },
                   reviewBody:
-                    "I've hired Hector and Junior multiple times, and they always deliver top-notch results. Their work is clean, detailed, and professional every time. This hardworking father-son team is punctual, tidy, and fast.",
+                    "The HRC team did a great job refinishing our kitchen cabinets, epoxying the exterior floor, and completing a full exterior paint job. Professional work and quality results. Highly recommend!",
                 },
               ],
             }),

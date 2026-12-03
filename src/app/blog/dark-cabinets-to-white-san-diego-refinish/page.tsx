@@ -188,7 +188,7 @@ export default function DarkCabinetsToWhitePage() {
         <h2>Thinking about your cabinets?</h2>
         <p>
           If your cabinet boxes are solid and you just hate the color, refinishing is
-          almost always the smarter move. We are a father and son team, licensed,
+          almost always the smarter move. We are owner operated, licensed,
           bonded and insured (CSLB #1158346), and we give free, itemized estimates
           across San Diego County. Learn more about our{" "}
           <Link href="/services/cabinet-refinishing">cabinet refinishing</Link> or{" "}

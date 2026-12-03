@@ -18,7 +18,7 @@ const SERVICES = [
 ];
 
 const BENEFITS = [
-  { title: "20+ Years Local", description: "Family-run since 2003, with hundreds of San Diego County homes painted." },
+  { title: "20+ Years Local", description: "Owner-operated since 2003, with hundreds of San Diego County homes painted." },
   { title: "Licensed & Insured", description: "Fully licensed (CSLB LIC #1158346), bonded, and insured for your peace of mind." },
   { title: "Premium Materials", description: "Benjamin Moore, Sherwin Williams, and Dunn-Edwards for lasting results." },
   { title: "5.0 Star Rated", description: "Clean, on-time, respectful crews that treat your home like their own." },
@@ -38,7 +38,7 @@ export async function generateMetadata({
   if (!c) return {};
   return {
     title: `Painters in ${c.name}, CA`,
-    description: `Professional house painting, stucco, and coating services in ${c.name}, CA. ${c.localFocus} Family-run, 20+ years, 5-star rated. Free estimates.`,
+    description: `Professional house painting, stucco, and coating services in ${c.name}, CA. ${c.localFocus} Owner-operated, 20+ years, 5-star rated. Free estimates.`,
     alternates: { canonical: `https://hrccoatingsco.com/painters/${c.slug}` },
   };
 }
@@ -139,7 +139,7 @@ export default async function CityPage({
             <span className="text-orange">{c.name}, CA</span>
           </h1>
           <p className="mt-6 max-w-xl text-base sm:text-lg text-white/80 leading-relaxed">
-            Trusted interior, exterior, and coating services for {c.name} homeowners. Family-run, 20+ years, and 5-star rated across San Diego County.
+            Trusted interior, exterior, and coating services for {c.name} homeowners. Owner-operated, 20+ years, and 5-star rated across San Diego County.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
             <Link href="#contact" className="group inline-flex items-center justify-center gap-2 rounded-full bg-orange text-white px-7 py-4 text-[12px] font-extrabold uppercase tracking-wider transition-all hover:bg-red">

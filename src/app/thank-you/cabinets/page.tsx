@@ -151,7 +151,7 @@ export default function CabinetThankYouPage() {
           <span className="font-semibold" style={{ color: "#DB143C" }}>
             Save this number to your contacts.
           </span>{" "}
-          It&apos;s Junior&apos;s direct line — father &amp; son team, licensed,
+          It&apos;s Junior&apos;s direct line. Owner operated, licensed,
           bonded &amp; insured. CSLB&nbsp;#1158346.
         </p>
       </section>

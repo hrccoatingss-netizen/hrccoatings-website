@@ -278,7 +278,7 @@ export default function QuoteForm() {
           </div>
 
           <p className="mt-6 text-center text-[13.5px] leading-relaxed text-white/45">
-            Father and son, painting San Diego County since 2003.
+            Owner operated, painting San Diego County since 2003.
           </p>
         </div>
       </div>

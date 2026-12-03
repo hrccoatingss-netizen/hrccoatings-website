@@ -15,9 +15,9 @@ const PHONE_TEL = "+16192893908";
 
 const reviews = [
   {
-    name: "Jessica Aliano",
-    role: "Local Realtor, Carlsbad",
-    text: "I've hired Hector and Junior multiple times and they always deliver top notch results. As a local realtor, I now refer them to all of my real estate clients.",
+    name: "Gustavo Noriega",
+    role: "Homeowner",
+    text: "Very reasonably priced and a hard working, get it done company. Will definitely hire them for every upcoming project. 10 out of 10 recommended.",
   },
   {
     name: "Christopher Melendez",
@@ -189,13 +189,13 @@ export default function ThankYouPage() {
         </p>
       </section>
 
-      {/* FATHER & SON — WHO'S CALLING YOU */}
+      {/* THE OWNER — WHO'S CALLING YOU */}
       <section className="relative z-10 mx-auto max-w-6xl px-6 pb-16 sm:px-12 sm:pb-20">
         <div className="grid items-center gap-8 border border-[#0e0e0e]/12 bg-white/60 p-7 sm:grid-cols-2 sm:p-10">
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
             <Image
               src="/images/team-photo.jpg"
-              alt="Hector and Junior Rivera, the father and son team behind HRCCoatings"
+              alt="Junior Rivera, the owner behind HRCCoatings"
               fill
               className="object-cover object-[50%_30%]"
               sizes="(max-width: 640px) 100vw, 50vw"
@@ -212,12 +212,12 @@ export default function ThankYouPage() {
               Who&apos;s Calling You
             </div>
             <h2 className="text-3xl font-black tracking-[-0.02em] sm:text-4xl">
-              A father &amp; son team,
+              A real owner,
               <br />
               not a call center.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#3a3530]">
-              HRCCoatings is Hector and Junior Rivera — a family-owned San Diego
+              HRCCoatings is Junior Rivera, an owner-operated San Diego
               painting company with 20+ years of craft behind every wall, cabinet,
               and exterior we touch. When you pick up, you&apos;re talking to the
               owner. When we paint, the owner is on your job.

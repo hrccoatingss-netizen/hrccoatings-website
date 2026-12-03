@@ -93,7 +93,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-[14px] text-white/60 leading-relaxed max-w-xs">
-              Faith-based, family-run painting company serving San Diego County for over 20 years.
+              Faith-based, owner-operated painting company serving San Diego County for over 20 years.
             </p>
 
             {/* Social */}

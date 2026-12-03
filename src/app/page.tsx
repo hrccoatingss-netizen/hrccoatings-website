@@ -241,7 +241,7 @@ const faqItems = [
   {
     question: "Are you licensed and insured?",
     answer:
-      "Yes. HRCCoatings Inc is fully licensed (CSLB LIC #1158346), bonded, and insured. We are a family-run painting company with over 20 years of experience serving San Diego County.",
+      "Yes. HRCCoatings Inc is fully licensed (CSLB LIC #1158346), bonded, and insured. We are an owner-operated painting company with over 20 years of experience serving San Diego County.",
   },
   {
     question: "What paint brands do you use?",
@@ -439,7 +439,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-5 sm:mt-8 max-w-xl text-[15px] sm:text-lg text-white/80 leading-relaxed font-medium">
-              Father and son. 20 plus years of experience. Premium paints, clean
+              Owner operated. 20 plus years of experience. Premium paints, clean
               job sites, and finishes that last. From single accent walls to full
               commercial buildouts.
             </p>
@@ -728,7 +728,7 @@ export default function Home() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-3xl">
                 <Image
                   src="/images/team-photo.jpg"
-                  alt="Hector and Junior Rivera, HRCCoatings Inc team"
+                  alt="Junior Rivera, owner of HRCCoatings Inc"
                   fill
                   className="object-cover object-[50%_30%]"
                   sizes="(max-width: 1024px) 100vw, 60vw"
@@ -743,10 +743,10 @@ export default function Home() {
                     <span className="text-[12px] font-bold text-ink-soft">5.0</span>
                   </div>
                   <p className="text-sm text-ink-soft leading-snug font-medium">
-                    &ldquo;Hardworking father son team. Punctual, tidy, fast. Excellent stucco work too.&rdquo;
+                    &ldquo;Top tier service. I trust JR with everything. Nothing less than excellence from these guys!&rdquo;
                   </p>
                   <p className="mt-3 text-[11px] text-stone uppercase tracking-wider font-bold">
-                    Jessica, Realtor
+                    Chris, Repeat Customer
                   </p>
                 </div>
               </div>
@@ -756,20 +756,20 @@ export default function Home() {
             <div className="lg:col-span-5">
               <SectionLabel>The team</SectionLabel>
               <h2 className="font-black tracking-[-0.04em] leading-[0.95] text-5xl sm:text-6xl text-ink uppercase">
-                HECTOR &amp;<br />
-                <span className="text-navy">JUNIOR RIVERA.</span>
+                JUNIOR<br />
+                <span className="text-navy">RIVERA.</span>
               </h2>
               <p className="mt-3 text-sm uppercase tracking-[0.18em] text-stone font-bold">
-                Father &amp; Son. Founders.
+                Owner &amp; Operator.
               </p>
               <div className="mt-6 space-y-4 text-[15px] text-stone leading-relaxed font-medium">
                 <p>
-                  Twenty plus years of combined expertise. A father son team
-                  obsessed with craftsmanship, honest communication, and finishes
-                  that hold up.
+                  Twenty plus years of expertise behind the company, and an
+                  owner obsessed with craftsmanship, honest communication, and
+                  finishes that hold up.
                 </p>
                 <p>
-                  As a faith based, family run business, every project gets
+                  As a faith based, owner run business, every project gets
                   the personal care and attention to detail larger crews
                   simply can&apos;t match.
                 </p>

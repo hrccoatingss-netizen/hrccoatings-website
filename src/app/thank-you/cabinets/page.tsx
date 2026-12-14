@@ -3,16 +3,16 @@ import Image from "next/image";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Thank You — Watch How We Transform Cabinets",
+  title: "Thank You — Hear From Our Cabinet Customers",
   description:
-    "Your cabinet refinishing estimate request has been received. Junior will call you shortly — watch our full refinishing process while you wait.",
+    "Your cabinet refinishing estimate request has been received. Junior will call you shortly — hear from a real customer while you wait.",
   robots: { index: false, follow: false },
   alternates: { canonical: "https://hrccoatingsco.com/thank-you/cabinets" },
 };
 
 const PHONE_DISPLAY = "(619) 289-3908";
 const PHONE_TEL = "+16192893908";
-const IG_REEL = "https://www.instagram.com/reel/DbEFQZ9Pkr6/";
+const IG_REEL = "https://www.instagram.com/reel/DdUWcxhPmss/";
 
 export default function CabinetThankYouPage() {
   return (
@@ -91,7 +91,8 @@ export default function CabinetThankYouPage() {
               Junior will personally call you in the next few minutes
             </span>{" "}
             from <span className="font-semibold">{PHONE_DISPLAY}</span> — save the
-            number. While you wait, watch exactly how we do it:
+            number. While you wait, hear it from a customer who just had his
+            kitchen done:
           </p>
         </div>
       </section>
@@ -106,7 +107,7 @@ export default function CabinetThankYouPage() {
             style={{ margin: 0, width: "100%", minHeight: 560 }}
           >
             <a href={IG_REEL} target="_blank" rel="noopener noreferrer">
-              Watch our 14-step cabinet refinishing process on Instagram
+              Watch a real HRCCoatings customer answer the hard questions
             </a>
           </blockquote>
         </div>
@@ -121,7 +122,7 @@ export default function CabinetThankYouPage() {
             color: "#0B2C75",
           }}
         >
-          Watch our full 14-step process on Instagram →
+          Hear from a real customer on Instagram →
         </a>
       </section>
 

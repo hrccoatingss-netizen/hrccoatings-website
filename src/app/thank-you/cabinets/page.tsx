@@ -201,7 +201,7 @@ export default function CabinetThankYouPage() {
           <p className="mt-4 text-center text-sm leading-relaxed text-[#3a3530]">
             Sprayed factory-style finish. Doors and drawers labeled, removed, and
             refinished piece by piece — then reinstalled and aligned. This is the
-            process you just watched, on a real San Diego kitchen.
+            same work you just heard about, on a real San Diego kitchen.
           </p>
         </div>
       </section>

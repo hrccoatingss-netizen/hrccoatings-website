@@ -1,6 +1,6 @@
 "use server";
 
-import { createContact, createOpportunity } from "@/lib/ghl";
+import { createContact, createOpportunity, flagRepeatLead } from "@/lib/ghl";
 
 type FormData = {
   firstName: string;
@@ -9,6 +9,7 @@ type FormData = {
   email: string;
   service: string;
   timeline: string;
+  bestTime?: string;
   message: string;
   source?: string;
 };
@@ -24,6 +25,7 @@ export async function submitEstimateForm(data: FormData) {
       source: data.source || "Website Form",
       service: data.service,
       timeline: data.timeline,
+      bestTime: data.bestTime,
     });
 
     const contactId = contactRes.contact?.id;
@@ -32,12 +34,16 @@ export async function submitEstimateForm(data: FormData) {
     }
 
     // 2. Create opportunity in GHL pipeline
-    await createOpportunity({
+    const { duplicate } = await createOpportunity({
       contactId,
       name: `${data.firstName} ${data.lastName} - ${data.service}`,
       service: data.service,
       message: data.message,
+      source: data.source,
     });
+
+    // 3. Already in the pipeline: flag them so the alert server still texts Junior.
+    if (duplicate) await flagRepeatLead(contactId, data.source || "Website Form");
 
     return { success: true };
   } catch (err) {

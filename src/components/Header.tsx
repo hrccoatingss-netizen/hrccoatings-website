@@ -33,7 +33,7 @@ export default function Header() {
   const dropdownRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
 
-  const HIDE_NAV_ROUTES = ["/thank-you", "/go"];
+  const HIDE_NAV_ROUTES = ["/thank-you", "/go", "/sign"];
   if (HIDE_NAV_ROUTES.some((p) => pathname === p || pathname.startsWith(p + "/"))) {
     return null;
   }

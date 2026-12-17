@@ -1,19 +1,12 @@
 import type { Metadata } from "next";
-import { Archivo_Black, JetBrains_Mono } from "next/font/google";
-import QuoteForm from "./QuoteForm";
+import { Archivo_Black } from "next/font/google";
+import StepForm from "@/components/StepForm";
 
 const display = Archivo_Black({
   weight: "400",
   subsets: ["latin"],
   display: "swap",
   variable: "--font-display",
-});
-
-const mono = JetBrains_Mono({
-  weight: ["500", "700"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-tech",
 });
 
 export const metadata: Metadata = {
@@ -24,10 +17,11 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+// This route is printed on the van. Never rename or delete it.
 export default function GoPage() {
   return (
-    <div className={`${display.variable} ${mono.variable}`}>
-      <QuoteForm />
+    <div className={display.variable}>
+      <StepForm source="Van QR" message="Scanned the QR code on the van" />
     </div>
   );
 }

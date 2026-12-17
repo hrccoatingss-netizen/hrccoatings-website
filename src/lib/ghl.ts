@@ -66,7 +66,8 @@ export async function createContact(data: {
       firstName: data.firstName,
       lastName: data.lastName,
       phone: data.phone,
-      email: data.email,
+      // GHL rejects the whole lead (422) if email is sent blank, so leave it out.
+      ...(data.email ? { email: data.email } : {}),
       source: data.source,
       tags: ["website-lead"],
       ...(customFields.length ? { customFields } : {}),

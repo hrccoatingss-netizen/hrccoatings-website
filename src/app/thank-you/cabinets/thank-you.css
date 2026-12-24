@@ -15,7 +15,7 @@
 .ty .b-gh { background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35) }
 /* hero */
 .ty .hero { position:relative;color:#fff;background:var(--deep);overflow:hidden }
-.ty .hero .bg { position:absolute;inset:0;background:url(/images/thank-you-cabinets/hero.jpg) center 35%/cover }
+.ty .hero .bg { position:absolute;inset:0;background:url(/images/ty-cabinets/hero.jpg) center 35%/cover }
 .ty .hero .bg:after { content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,72,.55),rgba(6,26,72,.82) 45%,var(--deep) 88%) }
 .ty .hero>* { position:relative }
 .ty .top { display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.12) }
@@ -94,7 +94,7 @@
 .ty .q p { font-size:19px;font-weight:700;line-height:1.35 }
 .ty .q .by { margin-top:12px;font:600 11px var(--M);letter-spacing:.1em;color:var(--mut);text-transform:uppercase }
 .ty .stars { color:var(--or);letter-spacing:2px;font-size:16px;margin-bottom:8px }
-.ty .vid { margin-top:12px;border-radius:14px;aspect-ratio:9/12;background:linear-gradient(rgba(6,26,72,.35),rgba(6,26,72,.8)),url(/images/thank-you-cabinets/hero.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;font:600 11px var(--M);letter-spacing:.12em;text-transform:uppercase }
+.ty .vid { margin-top:12px;border-radius:14px;aspect-ratio:9/12;background:linear-gradient(rgba(6,26,72,.35),rgba(6,26,72,.8)),url(/images/ty-cabinets/hero.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;font:600 11px var(--M);letter-spacing:.12em;text-transform:uppercase }
 .ty .vid .pl { width:70px;height:70px;border-radius:50%;background:var(--or);display:flex;align-items:center;justify-content:center }
 .ty .ba { display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px }
 .ty .ba figure { position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4 }

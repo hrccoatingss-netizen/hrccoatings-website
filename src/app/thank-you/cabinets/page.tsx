@@ -29,12 +29,12 @@ export default function CabinetThankYouPage() {
         `}
       </Script>
 <header className="hero"><div className="bg"></div>
-  <div className="top"><img src="/images/thank-you-cabinets/logo.png" alt="HRCCoatings" /><span>LICENSED &middot; CSLB #1158346</span></div>
+  <div className="top"><img src="/images/ty-cabinets/logo.png" alt="HRCCoatings" /><span>LICENSED &middot; CSLB #1158346</span></div>
   <div className="w">
     <div className="live"><i></i>REQUEST RECEIVED</div>
     <h1>Junior is about to <span className="o">call you.</span></h1>
     <span className="num">(619) 289-3908</span>
-    <div className="card"><img src="/images/thank-you-cabinets/junior_face.jpg" alt="Junior" /><div><b>This is who&apos;s calling.</b><span>Junior, owner of HRCCoatings. No call center, no salesman. He calls at the time you picked.</span></div></div>
+    <div className="card"><img src="/images/ty-cabinets/junior_face.jpg" alt="Junior" /><div><b>This is who&apos;s calling.</b><span>Junior, owner of HRCCoatings. No call center, no salesman. He calls at the time you picked.</span></div></div>
     <a className="btn b-or" href="sms:+16192893908?&body=Hi%20Junior%2C%20here%20are%20photos%20of%20my%20kitchen%3A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Text Junior my photos</a>
     <a className="btn b-wh" href="/junior-hrccoatings.vcf" download="Junior-HRCCoatings.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Save Junior&apos;s number</a>
   </div>
@@ -68,9 +68,9 @@ export default function CabinetThankYouPage() {
   <h2>Your house <span className="o">stays protected.</span></h2>
   <p className="sub">Real photos from the Rancho Santa Fe job. This is what your kitchen looks like while we work.</p>
   <div className="jp">
-    <figure className="big"><img loading="lazy" src="/images/thank-you-cabinets/p_IMG_2049_14.0.jpg" alt="" /><figcaption>Spraying on site, everything masked</figcaption></figure>
-    <figure><img loading="lazy" src="/images/thank-you-cabinets/p_IMG_1935_5.0.jpg" alt="" /><figcaption>Appliances and walls sealed off</figcaption></figure>
-    <figure><img loading="lazy" src="/images/thank-you-cabinets/p_IMG_2048_24.0.jpg" alt="" /><figcaption>Every door labeled and sprayed on racks</figcaption></figure>
+    <figure className="big"><img src="/images/ty-cabinets/p_IMG_2049_14.jpg" alt="" /><figcaption>Spraying on site, everything masked</figcaption></figure>
+    <figure><img src="/images/ty-cabinets/p_IMG_1935_5.jpg" alt="" /><figcaption>Appliances and walls sealed off</figcaption></figure>
+    <figure><img src="/images/ty-cabinets/p_IMG_2048_24.jpg" alt="" /><figcaption>Every door labeled and sprayed on racks</figcaption></figure>
   </div>
   <div className="fact"><b>95</b><span>pieces in Ricco&apos;s kitchen. Doors, drawers and boxes done in 7 work days.</span></div>
 </div></section>
@@ -80,11 +80,11 @@ export default function CabinetThankYouPage() {
   <h2>Everything <span className="o">in writing.</span></h2>
   <p className="sub">What an HRCCoatings proposal looks like. No vague one-liners.</p>
   <div className="doc">
-    <div className="hd"><img src="/images/thank-you-cabinets/logo.png" alt="" /><span>PROPOSAL HRC-2026-1<span className="blur">29</span><br />CSLB #1158346</span></div>
+    <div className="hd"><img src="/images/ty-cabinets/logo.png" alt="" /><span>PROPOSAL HRC-2026-1<span className="blur">29</span><br />CSLB #1158346</span></div>
     <div className="bd">
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><h4>Cabinet Refinishing</h4><span className="stamp">SAMPLE</span></div>
       <div className="to">Prepared for <span className="blur">Jennifer Smith</span>, San Diego</div>
-      <div className="th"><img loading="lazy" src="/images/thank-you-cabinets/before.jpg" alt="" /><img loading="lazy" src="/images/thank-you-cabinets/greige.jpg" alt="" /><img loading="lazy" src="/images/thank-you-cabinets/black.jpg" alt="" /></div>
+      <div className="th"><img src="/images/ty-cabinets/before.jpg" alt="" /><img src="/images/ty-cabinets/greige.jpg" alt="" /><img src="/images/ty-cabinets/black.jpg" alt="" /></div>
       <div className="cap">Your kitchen, rendered in your top colors</div>
       <div className="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Doors and drawers labeled, removed, sprayed</div>
       <div className="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Degrease, sand, bonding primer</div>
@@ -102,9 +102,9 @@ export default function CabinetThankYouPage() {
   <h2>Don&apos;t take <span className="o">my word for it.</span></h2>
   <div className="q"><div className="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&quot;It&apos;s rare when you find a contractor that has the attention to detail that you would have yourself.&quot;</p><div className="by">Ricco &middot; Rancho Santa Fe</div></div>
   <div className="q"><p>&quot;I got 4 or 5 quotes. A couple were pretty extreme on the high end. What won me over was the genuine, down-to-earth nature the entire way through.&quot;</p><div className="by">Ricco &middot; Rancho Santa Fe</div></div>
-  <div className="vid"><video controls playsInline preload="none" poster="/images/thank-you-cabinets/ricco-poster.jpg" aria-label="Ricco's full review"><source src="/videos/ricco-cabinet-review.mp4" type="video/mp4" /></video></div>
+  <div className="vid"><video controls playsInline preload="none" poster="/images/ty-cabinets/ricco-poster.jpg" aria-label="Ricco's full review"><source src="/videos/ricco-cabinet-review.mp4" type="video/mp4" /></video></div>
   <div className="cap" style={{ marginTop: "28px" }}>Another San Diego cabinet job</div>
-  <div className="ba"><figure><img loading="lazy" src="/images/thank-you-cabinets/ba_before.jpg" alt="Before" /><figcaption>BEFORE</figcaption></figure><figure><img loading="lazy" src="/images/thank-you-cabinets/ba_after.jpg" alt="After" /><figcaption>AFTER</figcaption></figure></div>
+  <div className="ba"><figure><img src="/images/ty-cabinets/ba_before.jpg" alt="Before" /><figcaption>BEFORE</figcaption></figure><figure><img src="/images/ty-cabinets/ba_after.jpg" alt="After" /><figcaption>AFTER</figcaption></figure></div>
 </div></section>
 
 <section className="dk"><div className="w">

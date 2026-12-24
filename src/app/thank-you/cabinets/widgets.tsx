@@ -20,7 +20,7 @@ export function ColorPicker() {
         {COLORS.map((c) => (
           <img
             key={c.key}
-            src={`/images/thank-you-cabinets/${c.key}.jpg`}
+            src={`/images/ty-cabinets/${c.key}.jpg`}
             alt={c.key === picked.key ? `Kitchen cabinets: ${c.name}` : ""}
             style={{ opacity: c.key === picked.key ? 1 : 0 }}
           />

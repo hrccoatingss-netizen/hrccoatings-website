@@ -35,6 +35,7 @@ export default function CabinetThankYouPage() {
     <h1>Junior is about to <span className="o">call you.</span></h1>
     <span className="num">(619) 289-3908</span>
     <div className="card"><img src="/images/thank-you-cabinets/junior_face.jpg" alt="Junior" /><div><b>This is who&apos;s calling.</b><span>Junior, owner of HRCCoatings. No call center, no salesman. He calls at the time you picked.</span></div></div>
+    <a className="btn b-or" href="sms:+16192893908?&body=Hi%20Junior%2C%20here%20are%20photos%20of%20my%20kitchen%3A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Text Junior my photos</a>
     <a className="btn b-wh" href="/junior-hrccoatings.vcf" download="Junior-HRCCoatings.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Save Junior&apos;s number</a>
   </div>
 </header>
